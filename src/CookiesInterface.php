@@ -16,7 +16,7 @@ namespace Tobento\Service\Cookie;
 use IteratorAggregate;
 
 /**
- * CookiesInterface
+ * @extends IteratorAggregate<int, CookieInterface>
  */
 interface CookiesInterface extends IteratorAggregate
 {

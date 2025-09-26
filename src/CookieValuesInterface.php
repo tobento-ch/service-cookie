@@ -17,7 +17,8 @@ use ArrayAccess;
 use IteratorAggregate;
 
 /**
- * CookieValuesInterface
+ * @extends ArrayAccess<string, mixed>
+ * @extends IteratorAggregate<string, mixed>
  */
 interface CookieValuesInterface extends ArrayAccess, IteratorAggregate
 {
@@ -33,9 +34,8 @@ interface CookieValuesInterface extends ArrayAccess, IteratorAggregate
     /**
      * Check if a value by name exists.
      *
-     * @param string|int $key The key.
-     * @param mixed $default A default value.
-     * @return mixed The the default value if not exist.
+     * @param string $name
+     * @return bool
      */
     public function has(string $name): bool;
     
