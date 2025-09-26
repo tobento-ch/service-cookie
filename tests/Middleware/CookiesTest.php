@@ -107,7 +107,7 @@ class CookiesTest extends TestCase
         $container->set(EncrypterInterface::class, function() {
             $key = (new Crypto\KeyGenerator())->generateKey();
             $encrypterFactory = new Crypto\EncrypterFactory();
-            return $encrypterFactory->createEncrypter(key: $key);
+            return $encrypterFactory->createEncrypter(name: 'foo', config: ['key' => $key]);
         });
         
         // Response Test:

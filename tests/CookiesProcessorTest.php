@@ -77,7 +77,7 @@ class CookiesProcessorTest extends TestCase
         
         $encrypterFactory = new Crypto\EncrypterFactory();
         
-        $encrypter = $encrypterFactory->createEncrypter(key: $key);
+        $encrypter = $encrypterFactory->createEncrypter(name: 'foo', config: ['key' => $key]);
         
         $processor = new CookiesProcessor(
             encrypter: $encrypter,
